@@ -140,10 +140,7 @@ class DirectedGraph:
         return (
             f"{self.name}: {{\n"
             + "\n".join(
-                [
-                    f"{k} : {[v for v in values]},"
-                    for k, values in self._successors.items()
-                ]
+                [f"{k} : {[*values]}," for k, values in self._successors.items()]
             )
             + "\n}\n"
         )
