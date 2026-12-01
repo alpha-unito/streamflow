@@ -7,7 +7,7 @@ name = "streamflow"
 authors = [
     {name = "Iacopo Colonnelli", email = "iacopo.colonnelli@unito.it"}
 ]
-description = "StreamFlow framework"
+description = "Container-native workflow manager for hybrid infrastructures"
 readme = "README.md"
 requires-python = ">=3.11"
 license = {text = "LGPL-3.0-or-later"}
