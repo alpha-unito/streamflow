@@ -32,7 +32,7 @@ dependencies = [
     "aiohttp==3.14.5",
     "aiosqlite==0.22.1",
     "antlr4-python3-runtime==4.13.2",
-    "asyncssh==2.24.1",
+    "asyncssh==2.24.2",
     "bcrypt==5.0.0",
     "cachebox==6.2.11",
     "cwl-utils==0.47",
