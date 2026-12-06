@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Dependencies
+
+- Bump filelock from 4.2.4 to 4.3.0 ([#1220](https://github.com/alpha-unito/streamflow/pull/1220))
+
 ### Dev Dependencies
 
 - Bump github/codeql-action from 4.39.4 to 4.39.7 ([#1222](https://github.com/alpha-unito/streamflow/pull/1222))
