@@ -35,11 +35,11 @@ jobs:
       security-events: write
     steps:
       - uses: actions/checkout@v7
-      - uses: github/codeql-action/init@v4.39.4
+      - uses: github/codeql-action/init@v4.39.7
         with:
           config-file: .github/codeql/config.yml
           languages: python
-      - uses: github/codeql-action/analyze@v4.39.4
+      - uses: github/codeql-action/analyze@v4.39.7
   cwl-conformance:
     name: "CWL conformance tests"
     strategy:
@@ -119,7 +119,7 @@ jobs:
       - name: "Install dependencies on RISC-V"
         run: |
           sudo apt-get update
-          sudo apt-get install -yq libffi-dev gcc-14
+          sudo apt-get install -yq libffi-dev gcc-14 nodejs
           sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-14 100
         if: ${{ endsWith(matrix.on, '-riscv') }}
       - name: "Test CWL ${{ matrix.version }} conformance"
