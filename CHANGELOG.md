@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Dependencies
 
+- Bump cachebox from 6.2.11 to 6.2.12 ([#1224](https://github.com/alpha-unito/streamflow/pull/1224))
 - Bump filelock from 4.2.4 to 4.3.0 ([#1220](https://github.com/alpha-unito/streamflow/pull/1220))
 
 ### Dev Dependencies
