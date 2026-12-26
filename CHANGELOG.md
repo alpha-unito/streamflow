@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Dev Dependencies
 
 - Bump github/codeql-action from 4.39.4 to 4.39.7 ([#1222](https://github.com/alpha-unito/streamflow/pull/1222))
+- Bump pyupgrade from 3.21.2 to 3.22.0 ([#1191](https://github.com/alpha-unito/streamflow/pull/1191))
 - Bump types-psutil from 7.2.2.20261111 to 7.2.2.20261122 ([#1216](https://github.com/alpha-unito/streamflow/pull/1216))
 
 ## [0.2.0] - 2026-11-27
