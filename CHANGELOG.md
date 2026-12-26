@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Dependencies
 
+- Bump asyncssh from 2.24.1 to 2.24.2 ([#1219](https://github.com/alpha-unito/streamflow/pull/1219))
 - Bump filelock from 4.2.4 to 4.3.0 ([#1220](https://github.com/alpha-unito/streamflow/pull/1220))
 
 ### Dev Dependencies
