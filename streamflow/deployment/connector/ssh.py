@@ -75,12 +75,6 @@ class SSHContext:
         return await asyncssh.connect(
             client_keys=config.client_keys,
             compression_algs=None,
-            encryption_algs=[
-                "aes128-gcm@openssh.com",
-                "aes256-ctr",
-                "aes192-ctr",
-                "aes128-ctr",
-            ],
             known_hosts=() if config.check_host_key else None,
             host=hostname,
             passphrase=get_param_from_file(
