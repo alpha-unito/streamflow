@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump github/codeql-action from 4.39.4 to 4.39.7 ([#1222](https://github.com/alpha-unito/streamflow/pull/1222))
 - Bump mypy from 2.4.1 to 2.5.0 ([#1223](https://github.com/alpha-unito/streamflow/pull/1223))
 - Bump pyupgrade from 3.21.2 to 3.22.0 ([#1191](https://github.com/alpha-unito/streamflow/pull/1191))
+- Bump sphinx-rtd-theme from 3.1.0 to 3.1.1 ([#1228](https://github.com/alpha-unito/streamflow/pull/1228))
 - Bump types-psutil from 7.2.2.20261111 to 7.2.2.20261122 ([#1216](https://github.com/alpha-unito/streamflow/pull/1216))
 
 ## [0.2.0] - 2026-11-27
